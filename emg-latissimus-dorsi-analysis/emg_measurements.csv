@@ -1,0 +1,7 @@
+exercise,channel,muscle_region,start_time,duration_s,min_uV,peak_uV,range_uV,average_uV,median_uV,dev_pct,q1_uV,q3_uV,iqr_uV,sd_uV,sd_over_avg,iqr_over_avg,power_uV2
+Wide-Grip Pull-Ups,Channel 1,Thoracic Fibers,00:00:08.526,7.263,3.93,796,792.07,236.90,232.0,0.54,109.7,342,232.3,162.72,0.687,0.981,1702.16
+Wide-Grip Pull-Ups,Channel 2,Lumbar Fibers,00:00:08.526,7.263,5.70,397,391.30,146.69,153.5,0.52,77.5,217,139.5,93.39,0.637,0.951,1076.60
+Close-Grip Pull-Ups,Channel 1,Thoracic Fibers,00:00:20.220,6.034,13.46,623,609.54,274.89,263.0,0.40,190.8,349,158.2,140.86,0.512,0.576,1683.94
+Close-Grip Pull-Ups,Channel 2,Lumbar Fibers,00:00:20.220,6.034,11.07,384,372.93,164.30,166.0,0.36,122.0,212,90.0,77.73,0.473,0.548,997.39
+Standing Rows,Channel 1,Thoracic Fibers,00:00:29.298,7.612,24.10,1050,1025.90,296.26,235.0,0.66,91.0,473,382.0,238.30,0.804,1.289,2220.18
+Standing Rows,Channel 2,Lumbar Fibers,00:00:29.298,7.612,13.24,490,476.76,143.39,118.0,0.67,40.0,238,198.0,111.47,0.777,1.381,1100.51
